@@ -1,6 +1,7 @@
 * [Open Austin Logos](https://github.com/open-austin/Open_Austin_Logo)
 * [Mateo's Open Austin Google Photo Album](https://goo.gl/photos/8UvL4jP175YKzdDx9)
 * Old photos from [Code Across 2014 Geospatial Jam](https://www.flickr.com/photos/infobong/sets/72157641488215105/)
+* Code for America [Brigade Logo](https://www.codeforamerica.org/brigade/static/images/new_logo.png)
 * Twitter photos from Code Across 2015:
   * https://twitter.com/ginahelfrich/status/571777257762512896
   * https://twitter.com/JaceDeloney/status/571788551060254720
