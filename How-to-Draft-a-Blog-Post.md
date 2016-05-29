@@ -33,7 +33,7 @@ There are three primary options:
         ---
         Begin your the body content of your post here. Use markdown syntax.
 
-    4b. _A small gotcha_: Jekyll doesn't like if you include the character `:` in a string. For example, if the title of your post was `2001: A Space Odyssey`, Jekyll would barf. To avoid this, either don't use `:` or wrap your string in quotes, like `"title: 2001: A Space Odyssey"`.
+    4b. _A small gotcha_: Jekyll doesn't like if you include the character `:` in a string. For example, if the title of your post was `2001: A Space Odyssey`, Jekyll would barf. To avoid this, either don't use `:` or wrap your string in quotes, like `title: "2001: A Space Odyssey"`.
   5. Draft the body of the post below the `---` in [Markdown](https://guides.github.com/features/mastering-markdown/) and/or HTML (Markdown compiles to HTML).
   6. Upload the thumbnail image (aka: featured image) you specified in the front matter to the [assets/images directory](https://github.com/open-austin/open-austin.github.io/tree/master/assets/images). You should be able to click the "Upload files" button.
     - All other photos you want to include in the body of the post also need to be uploaded here and referenced in the post as `![alt text describing the image](/assets/images/imagefile-name.jpg)`.
