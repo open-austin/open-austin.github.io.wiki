@@ -1,4 +1,4 @@
-# Welcome to the Open Austin Website wiki!
+## Welcome to the Open Austin Website wiki!
 
 Here you will find helpful documentation on how to contribute to our organization's website.
 
