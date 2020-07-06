@@ -3,8 +3,8 @@
 &nbsp;
 
 There are three primary options:
-- _(Easiest)_ Draft it as a markdown file or Google doc and send it to @mateoclarke or @luqmaan.
-- _(Hardest)_ Clone the `open-austin-org` repo to your local computer and submit your draft via a Pull Request to `master`. I use an app called [MacDown](http://macdown.uranusjr.com/) to edit Markdown files. The main advantage to this option is that you can preview what the post will look like on your local machine before deploying.
+- _(Easiest)_ Draft it as a markdown file or Google doc and send it to @mateoclarke or @mscarey.
+- _(Hardest)_ Clone the `open-austin-org` repo to your local computer and submit your draft via a Pull Request to `master`. If you need an app to edit Markdown files, try [VS Code)(https://code.visualstudio.com/). The main advantage to this option is that you can preview what the post will look like on your local machine before deploying.
 - _(Recommended)_ Try drafting it on Github.com
 
 &nbsp;
@@ -42,5 +42,4 @@ There are three primary options:
 ![upload-photos](https://cloud.githubusercontent.com/assets/5697474/13662320/2f826098-e65f-11e5-9f51-995188a8fd10.png)
 ![screen shot 2016-03-10 at 12 42 03 am](https://cloud.githubusercontent.com/assets/5697474/13662325/39d36e02-e65f-11e5-9f99-f0e94baf1545.png)
 7. Once you are done drafting the file and uploading images, save your file creating a new branch, opening a pull request and requesting someone to review and merge. 
-    - OR Publish it straight to `master`. Do this if you feel brave.
 <img width="872" alt="screen shot 2016-03-07 at 2 54 17 pm" src="https://cloud.githubusercontent.com/assets/5697474/13582973/ae1a74be-e474-11e5-9a2a-6acf1ded30a4.png">
