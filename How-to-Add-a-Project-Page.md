@@ -1,8 +1,8 @@
-Adding a new project listing to open-austin.org involves creating a new markdown file in the [_projects/](https://github.com/open-austin/open-austin.github.io/tree/master/_projects) directory of Open Austin's GitHub repo, and adding a screenshot of your project to the [assets/images/projects/screenshots/](https://github.com/open-austin/open-austin.github.io/tree/master/assets/images/projects/screenshots) directory. (Confusingly, the _projects/ directory is not the same thing as the projects/ directory.) If you're not comfortable enough with GitHub to post the files yourself, feel free to give the files to @mscarey instead of uploading them through GitHub.
+Adding a new project listing to open-austin.org involves creating a new markdown file in the [_projects/](https://github.com/open-austin/open-austin.github.io/tree/master/_projects) directory of Open Austin's GitHub repo, and adding a screenshot of your project to the [assets/images/projects/screenshots/](https://github.com/open-austin/open-austin.github.io/tree/master/assets/images/projects/screenshots) directory. (Confusingly, the `_projects/` directory is not the same thing as the `projects/` directory.) If you're not comfortable enough with GitHub to post the files yourself, feel free to give the files to @mscarey instead of uploading them through GitHub.
 
 ## Markdown file
 
-Here's an example of a good project listing. This file is appleseed.md in the _projects directory.
+Here's an example of a good project listing. This file is `appleseed.md` in the _projects directory.
 
 
 ```
